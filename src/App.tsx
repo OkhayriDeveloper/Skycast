@@ -1,7 +1,7 @@
-import WaetharApp from "./WeatherApp";
+import WeatherApp from "./WeatherApp";
+
 function App() {
-return(
-  <WaetharApp/>
-)
+  return <WeatherApp />;
 }
-export default App
+
+export default App;
